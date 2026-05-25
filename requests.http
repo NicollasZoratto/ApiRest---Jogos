@@ -1,0 +1,166 @@
+@url = http://localhost:3000
+
+### -----------------------------------------------
+### GÊNEROS
+### -----------------------------------------------
+
+POST http://localhost:3000/generos
+Content-Type: application/json
+
+{
+  "nome": "RPG"
+}
+
+###
+
+POST http://localhost:3000/generos
+Content-Type: application/json
+
+{
+  "nome": "Ação"
+}
+
+###
+
+POST http://localhost:3000/generos
+Content-Type: application/json
+
+{
+  "nome": "Esporte"
+}
+
+###
+
+GET http://localhost:3000/generos
+
+###
+
+GET http://localhost:3000/generos/1
+
+
+### -----------------------------------------------
+### PLATAFORMAS
+### -----------------------------------------------
+
+###
+
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+  "nome": "PC"
+}
+
+###
+
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+  "nome": "PlayStation 5"
+}
+
+###
+
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+  "nome": "Xbox Series X"
+}
+
+###
+
+GET http://localhost:3000/plataformas
+
+###
+
+GET http://localhost:3000/plataformas/2
+
+
+### -----------------------------------------------
+### JOGOS
+### -----------------------------------------------
+
+###
+
+POST http://localhost:3000/jogos
+Content-Type: application/json
+
+{
+  "titulo": "The Witcher 3: Wild Hunt",
+  "idGenero": 1
+}
+
+###
+
+POST http://localhost:3000/jogos
+Content-Type: application/json
+
+{
+  "titulo": "God of War",
+  "idGenero": 2
+}
+
+###
+
+POST http://localhost:3000/jogos
+Content-Type: application/json
+
+{
+  "titulo": "FIFA 24",
+  "idGenero": 3
+}
+
+###
+
+GET http://localhost:3000/jogos
+
+###
+
+GET http://localhost:3000/jogos/1
+
+
+### -----------------------------------------------
+### RELACIONAMENTOS JOGO E PLATAFORMA
+### -----------------------------------------------
+
+###
+
+POST http://localhost:3000/jogos/1/plataformas
+Content-Type: application/json
+
+{
+  "plataformaId": 1
+}
+
+###
+
+POST http://localhost:3000/jogos/1/plataformas
+Content-Type: application/json
+
+{
+  "plataformaId": 2
+}
+
+###
+
+POST http://localhost:3000/jogos/2/plataformas
+Content-Type: application/json
+
+{
+  "plataformaId": 2
+}
+
+###
+
+POST http://localhost:3000/jogos/3/plataformas
+Content-Type: application/json
+
+{
+  "plataformaId": 3
+}
+
+###
+
+DELETE http://localhost:3000/jogos/1/plataformas/1
